@@ -1,0 +1,458 @@
+.mn-co {
+    background-color: #f8f9fa;
+    transition: all 0.4s ease;
+    -webkit-transition: all 0.4s ease;
+    -moz-transition: all 0.4s ease;
+    -ms-transition: all 0.4s ease;
+    -o-transition: all 0.4s ease;
+}
+
+.sec-co {
+    background-color: rgba(206, 206, 206, 0.4);
+    backdrop-filter: blur(20px);
+    transition: all 0.4s ease;
+    -webkit-transition: all 0.2s ease;
+    -moz-transition: all 0.2s ease;
+    -ms-transition: all 0.2s ease;
+    -o-transition: all 0.2s ease;
+}
+
+.the-co {
+    background-color: #272c31;
+    backdrop-filter: blur(20px);
+    transition: all 0.4s ease;
+    -webkit-transition: all 0.2s ease;
+    -moz-transition: all 0.2s ease;
+    -ms-transition: all 0.2s ease;
+    -o-transition: all 0.2s ease;
+}
+
+.text-co{
+    color: #272c31;
+        transition: all 0.4s ease;
+    -webkit-transition: all 0.2s ease;
+    -moz-transition: all 0.2s ease;
+    -ms-transition: all 0.2s ease;
+    -o-transition: all 0.2s ease;
+}
+
+.btn-co{
+    background-color: rgba(99, 102, 241, 0.8);
+    backdrop-filter: blur(20px);
+}
+
+.bt-co{
+    background-color: rgba(77, 78, 167, 0.25);
+    backdrop-filter: blur(20px);
+}
+
+
+body:has(#mode:checked) .mn-co {
+    background-color: #111827;
+}
+
+body:has(#mode:checked) .sec-co {
+    background-color: rgba(31, 41, 55, 0.7);
+}
+
+body:has(#mode:checked) .text-co {
+    color: #f3f4f6;
+}
+
+body:has(#mode:checked) .the-co {
+    background-color: #f3f4f6;
+}
+
+
+*,
+*::after,
+*::before {
+    margin: 0;
+    padding: 0;
+    border: none;
+    outline: none;
+    list-style-type: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    box-sizing: border-box;
+}
+
+#mode {
+    display: none;
+}
+
+#nav {
+    display: none;
+}
+
+body {
+    background-color: #f8f9fa;
+    font-family: "Poppins", sans-serif;
+    height: 800vh;
+    transition: all 0.4s ease;
+    -webkit-transition: all 0.4s ease;
+    -moz-transition: all 0.4s ease;
+    -ms-transition: all 0.4s ease;
+    -o-transition: all 0.4s ease;
+}
+body:has(#mode:checked) {
+    background-color: #111827;
+}
+
+/* * ALL ROOT */
+
+/* * start style header */
+
+header nav {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    -webkit-transform: translateX(-50%);
+    -moz-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    -o-transform: translateX(-50%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.8rem;
+    width: 900px;
+    padding: 0.4rem 1rem;
+    border-radius: 50px;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+}
+
+header nav .logo {
+    padding: 0.3rem;
+    font-size: 2.3rem;
+    font-weight: 900;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+header nav .logo span:nth-of-type(2) {
+    color: #00028b;
+}
+
+
+/*  */
+
+
+header nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+header nav ul li a {
+    padding: 0.5rem 0.8rem;
+    border-radius: 50px;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    font-weight: 700;
+    transition: all 0.5s ease;
+    -webkit-transition: all 0.5s ease;
+    -moz-transition: all 0.5s ease;
+    -ms-transition: all 0.5s ease;
+    -o-transition: all 0.5s ease;
+    display: inline-block;
+    text-align: center;
+}
+
+header nav ul li {
+    transition: all 0.5s ease;
+    -webkit-transition: all 0.5s ease;
+    -moz-transition: all 0.5s ease;
+    -ms-transition: all 0.5s ease;
+    -o-transition: all 0.5s ease;
+}
+
+header nav ul li:hover{
+    transform: translateY(-8px);
+    -webkit-transform: translateY(-8px);
+    -moz-transform: translateY(-8px);
+    -ms-transform: translateY(-8px);
+    -o-transform: translateY(-8px);
+}
+
+header nav ul li:hover a{
+    padding: 0.6rem 1.1rem;
+    box-shadow: 0 10px 10px 0 rgba(0, 0, 0, 0.26);
+}
+
+
+/*  */
+
+
+header nav .l-mode {
+    background-color: #00028b;
+    cursor: pointer;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    -webkit-transition: all 0.4s ease;
+    -moz-transition: all 0.4s ease;
+    -ms-transition: all 0.4s ease;
+    -o-transition: all 0.4s ease;
+}
+
+header nav .l-mode:hover {
+    transform: translateY(-8px);
+    -webkit-transform: translateY(-8px);
+    -moz-transform: translateY(-8px);
+    -ms-transform: translateY(-8px);
+    -o-transform: translateY(-8px);
+    box-shadow: 0 10px 10px 0 rgba(0, 0, 0, 0.26);
+}
+
+header nav .l-mode :nth-child(1) {
+    font-size: 2.3rem;
+    transition: all 0.4s ease;
+    -webkit-transition: all 0.4s ease;
+    -moz-transition: all 0.4s ease;
+    -ms-transition: all 0.4s ease;
+    -o-transition: all 0.4s ease;
+}
+
+header nav .l-mode :nth-child(2) {
+    font-size: 0;
+    transition: all 0.4s ease;
+    -webkit-transition: all 0.4s ease;
+    -moz-transition: all 0.4s ease;
+    -ms-transition: all 0.4s ease;
+    -o-transition: all 0.4s ease;
+}
+
+body:has(#mode:checked) .l-mode :nth-child(1) {
+    font-size: 0;
+
+}
+body:has(#mode:checked) .l-mode :nth-child(2) {
+    font-size: 2.3rem;
+    color: white;
+}
+
+body:has(#mode:checked) .l-mode {
+    background-color: #f59e08;
+}
+
+/*  */
+
+
+header .login button a{
+    padding: 0.5rem 1.6rem;
+    position: fixed;
+    top: 35px;
+    right: 1.5% ;
+    font-weight: 800;
+    font-size: 1.4rem;
+    border-radius: 50px;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+    transition: all 0.5s ease;
+    -webkit-transition: all 0.5s ease;
+    -moz-transition: all 0.5s ease;
+    -ms-transition: all 0.5s ease;
+    -o-transition: all 0.5s ease;
+} 
+
+header .login button a:hover {
+    transform: translateY(-8px) scale(1.15,1.15);
+    -webkit-transform: translateY(-8px) scale(1.15,1.15);
+    -moz-transform: translateY(-8px) scale(1.15,1.15);
+    -ms-transform: translateY(-8px) scale(1.15,1.15);
+    -o-transform: translateY(-8px) scale(1.15,1.15);
+    box-shadow: 0 10px 10px 0 rgba(0, 0, 0, 0.26);
+}
+
+header .n-mode {
+    display: none;
+}
+
+
+/* * madia quirys */
+@media (max-width: 1200px) {
+    header nav {
+        left: 1.5%;
+        transform: translateX(0);
+        -webkit-transform: translateX(0);
+        -moz-transform: translateX(0);
+        -ms-transform: translateX(0);
+        -o-transform: translateX(0);
+        width: 780px;
+}
+}
+
+
+@media (max-width: 935px) {
+    header nav {
+        flex-direction: column;
+        gap: 30px;
+        width: 150px;
+        top: 145px;
+        padding: 2rem 0.1rem;
+        left: -300px;
+        transition: all 1s ease;
+        -webkit-transition: all 1s ease;
+        -moz-transition: all 1s ease;
+        -ms-transition: all 1s ease;
+        -o-transition: all 1s ease;
+}
+
+    header nav ul {
+        flex-direction: column;
+    }
+
+    header nav ul li a{
+        width: 120px;
+    }
+
+    header .login button a {
+        right: auto;
+        left: 30px;
+        top: 15px;
+    }
+
+    header nav .l-mode{
+        display: none;
+    }
+
+/*  */
+
+header .n-mode {
+    background-color: #00028b;
+    cursor: pointer;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    -webkit-transition: all 0.4s ease;
+    -moz-transition: all 0.4s ease;
+    -ms-transition: all 0.4s ease;
+    -o-transition: all 0.4s ease;
+    position: fixed;
+    top: 78px;
+    left: 25px;
+}
+
+header .n-mode:hover {
+    transform: translateY(-7px);
+    -webkit-transform: translateY(-7px);
+    -moz-transform: translateY(-7px);
+    -ms-transform: translateY(-7px);
+    -o-transform: translateY(-7px);
+    box-shadow: 0 10px 10px 0 rgba(0, 0, 0, 0.26);
+}
+
+header .n-mode :nth-child(1) {
+    font-size: 2.3rem;
+    transition: all 0.4s ease;
+    -webkit-transition: all 0.4s ease;
+    -moz-transition: all 0.4s ease;
+    -ms-transition: all 0.4s ease;
+    -o-transition: all 0.4s ease;
+}
+
+header .n-mode :nth-child(2) {
+    font-size: 0;
+    transition: all 0.4s ease;
+    -webkit-transition: all 0.4s ease;
+    -moz-transition: all 0.4s ease;
+    -ms-transition: all 0.4s ease;
+    -o-transition: all 0.4s ease;
+}
+
+body:has(#mode:checked) .n-mode :nth-child(1) {
+    font-size: 0;
+
+}
+body:has(#mode:checked) .n-mode :nth-child(2) {
+    font-size: 2.3rem;
+    color: white;
+}
+
+body:has(#mode:checked) .n-mode {
+    background-color: #f59e08;
+}
+
+/*  */
+
+header .s-nav {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    position: fixed;
+    top: 78px;
+    left: 100px;
+    transition: all 0.4s ease;
+    -webkit-transition: all 0.4s ease;
+    -moz-transition: all 0.4s ease;
+    -ms-transition: all 0.4s ease;
+    -o-transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+header .s-nav:hover {
+    transform: translateY(-7px);
+    -webkit-transform: translateY(-7px);
+    -moz-transform: translateY(-7px);
+    -ms-transform: translateY(-7px);
+    -o-transform: translateY(-7px);
+    box-shadow: 0 10px 10px 0 rgba(0, 0, 0, 0.26);
+}
+
+header .s-nav span {
+    width: 60%;
+    height: 3px;
+    transition: all 0.4s ease;
+    -webkit-transition: all 0.4s ease;
+    -moz-transition: all 0.4s ease;
+    -ms-transition: all 0.4s ease;
+    -o-transition: all 0.4s ease;
+}
+
+body:has(#nav:checked) nav{
+    left: 18px;
+}
+
+body:has(#nav:checked) .s-nav span:nth-of-type(2){
+    width: 35%;
+}
+
+}
+/* * end style header */
